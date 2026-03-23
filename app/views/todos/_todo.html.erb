@@ -1,0 +1,10 @@
+<li class="<%= class_names('p-2 flex items-center justify-between', 'line-through text-gray-400': todo.completed?) %>">
+  <span><%= todo.name %></span>
+
+  <%= link_to toggle_todo_path(todo), 
+              data: { turbo_method: :patch }, 
+              class: "text-xs bg-gray-200 mx-4 px-4 rounded hover:bg-gray-300" do %>
+              
+    <%= todo.pending? ? "Done" : "Undo" %>
+  <% end %>
+</li>

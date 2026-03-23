@@ -7,3 +7,9 @@
 #   ["Action", "Comedy", "Drama", "Horror"].each do |genre_name|
 #     MovieGenre.find_or_create_by!(name: genre_name)
 #   end
+
+Todo.create(name: "Study hotwire and Stimulus", status: :pending)
+Todo.create(name: "Record youtube video", status: :pending)
+Todo.create(name: "Say that Ruby is the best language", status: :completed)
+Todo.create(name: "Close 47 open browser tabs", status: :pending)
+Todo.create(name: "Actually read the documentation instead of guessing", status: :completed)
